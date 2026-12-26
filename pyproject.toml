@@ -1,0 +1,21 @@
+[project]
+name = "credit-risk-scorecard"
+version = "0.1.0"
+description = "Loan default prediction, points-based scorecard and profit-based approval cutoff"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas", "numpy", "scikit-learn", "lightgbm", "shap", "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "jupyter", "nbconvert", "ipykernel"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

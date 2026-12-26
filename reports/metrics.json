@@ -1,0 +1,38 @@
+{
+  "rows": {
+    "train": 19446,
+    "valid": 6482,
+    "test": 6483
+  },
+  "scorecard_test": {
+    "auc": 0.8876832489345141,
+    "ks": 0.6399042350710162,
+    "brier": 0.09285620905081399
+  },
+  "lightgbm_test": {
+    "auc": 0.9481451288398911,
+    "ks": 0.7515746633677565,
+    "brier": 0.05282635126551415
+  },
+  "cutoff": 0.2,
+  "policies_test": {
+    "approve_all": {
+      "profit": -4150434.4775,
+      "approval_rate": 1.0
+    },
+    "pd_below_0.50": {
+      "profit": 2876337.8075,
+      "approval_rate": 0.8405059386086688
+    },
+    "profit_cutoff": {
+      "profit": 3251805.9875,
+      "approval_rate": 0.7712478790683326
+    },
+    "loan_by_loan": {
+      "profit": 3167672.3075,
+      "approval_rate": 0.7248187567484189
+    }
+  },
+  "uplift_vs_0.50": 0.1305368858348186,
+  "loan_by_loan_uplift_vs_0.50": 0.10128660800562095
+}
